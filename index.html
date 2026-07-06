@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>naku gift vachindhoi.... jinkichika 2</title>
+    <link rel="stylesheet" href="/style.css" />
+
+    <style>
+      h1 {
+        text-align: center;
+      }
+      .lottery-container {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+      }
+      .box {
+        width: 170px;
+        height: 40px;
+        background-color: yellow;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        font-size: 20px;
+        margin: 5px;
+      }
+
+      .lottery-container-sheet {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .wining {
+        background-color: rgb(21, 201, 8);
+        color: aliceblue;
+      }
+      .highlightedBox {
+        border: 5px solid red;
+      }
+      #PickNumber {
+        background-color: green;
+        border: none;
+        padding: 10px 30px;
+        cursor: pointer;
+        color: aliceblue;
+        font-weight: bold;
+        border-radius: 5px;
+      }
+      #PickNumber:hover {
+        background-color: rgb(14, 77, 14);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Lottery game</h1>
+
+    <div class="lottery-container">
+      <div class="lottery-container-sheet" id="lottery-container-sheet">
+        <!-- <div class="box wining highlightedBox">1.cash </div> -->
+        <!-- <div class="box">2.toy car</div>
+        <div class="box">2.toy car</div>
+        <div class="box">2.toy car</div> -->
+      </div>
+      <h2 id="result"></h2>
+      <button id="PickNumber">pick a number</button>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
